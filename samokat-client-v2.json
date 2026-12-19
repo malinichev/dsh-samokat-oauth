@@ -1,0 +1,22 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/malinichev/dsh-samokat-oauth@main/samokat-client-v2.json",
+  "client_name": "DeepSeek Harness",
+  "client_uri": "https://github.com/malinichev/dsh-samokat-oauth",
+  "redirect_uris": [
+    "http://127.0.0.1:63921/mcp/oauth/callback/2f0da466b7a9961154180a1b07015bbd3ff7e14475f1b4b75ec81e72c1a9c173"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp.samokat.showcase:view mcp.samokat.address:update mcp.samokat.cart:update mcp.samokat.cart:checkout",
+  "application_type": "native",
+  "token_endpoint_auth_methods_supported": [
+    "none"
+  ],
+  "logo_uri": "https://avatars.githubusercontent.com/u/15274711?v=4"
+}
